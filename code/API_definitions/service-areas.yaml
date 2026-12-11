@@ -5,7 +5,7 @@ info:
 
     # Introduction
 
-    This API allows for discovering available service areas, which are the geographical areas offered by the network provider where consistent coverage according to indicated network profile(s) and QoS profiles is provided, and which is to be used in conjunction with the Dedicated Network API.
+    This API allows for discovering available service areas, which are the geographical areas offered by the network provider where consistent coverage according to indicated network profile(s) and QoS profiles is provided, and which is to be used in conjunction with e.g. the Dedicated Network API.
 
     # Service Areas
 
@@ -25,7 +25,7 @@ info:
 
     - Each Service Area has a unique identifier (areaId)
 
-    - The areaId serves as a reference when creating a Dedicated Network
+    - The areaId serves as a reference when creating e.g. a Dedicated Network
 
     - The API returns only Service Areas that the API Consumer is eligible to use based on their agreements
 
@@ -84,7 +84,7 @@ info:
   x-camara-commonalities: 0.9
 externalDocs:
   description: Product documentation at CAMARA
-  url: https://github.com/camaraproject/DedicatedNetworks
+  url: https://github.com/camaraproject/NetworkServiceAreas
 servers:
   - url: "{apiRoot}/service-areas/vwip"
     variables:
@@ -92,7 +92,7 @@ servers:
         default: http://localhost:9091
         description: API root, defined by the service provider, e.g. `api.example.com` or `api.example.com/somepath`
 tags:
-  - name: Areas
+  - name: Service Areas
     description: Discover and read service areas
 paths:
   /retrieve-service-areas:
