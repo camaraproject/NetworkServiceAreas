@@ -33,9 +33,8 @@ dependencies:
 apis:
   - api_name: service-areas
     target_api_version: 0.1.0
-    target_api_status: draft
+    target_api_status: alpha
     main_contacts:
       - hubertp-ericsson
       - eric-murray
       - Masa8106
-      - jlurien
